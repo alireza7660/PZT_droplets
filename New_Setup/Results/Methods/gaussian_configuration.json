@@ -1,0 +1,22 @@
+{
+  "model": "U(y)=C+A exp[-(y-mu)^2/(2 sigma^2)]",
+  "half_width_definition": "b_G=sigma sqrt(2 ln 2), half the fitted excess above background C",
+  "fit_half_window_mm": 5.0,
+  "minimum_points": 20,
+  "minimum_R_squared": 0.95,
+  "maximum_normalized_RMSE": 0.1,
+  "maximum_relative_absolute_residual": 0.25,
+  "maximum_iterations": 250,
+  "selected_stations_mm": [
+    2,
+    5,
+    10,
+    15,
+    20,
+    23
+  ],
+  "weighting": "Unweighted least squares on finite signed profile samples; no clipping; no assumed independent-sample fit confidence intervals",
+  "profile_display_coordinate": "y_centred=y_original-mu(s); Gaussian peak at zero; per-profile display translation only",
+  "profile_comparison_window": "Common symmetric interval entirely inside every shifted measured fit support, rounded inward to 0.1 mm",
+  "active_half_width": "b_G=sigma sqrt(2 ln 2), fitted excess above free background C; no alternative definitions"
+}

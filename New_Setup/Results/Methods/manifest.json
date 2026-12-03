@@ -1,0 +1,386 @@
+{
+  "figures": [
+    {
+      "category": "Mean_Velocity_Contours",
+      "stem": "mean_axial_velocity",
+      "files": [
+        "Mean_Velocity_Contours/mean_axial_velocity.pdf",
+        "Mean_Velocity_Contours/mean_axial_velocity.svg",
+        "Mean_Velocity_Contours/mean_axial_velocity.png"
+      ]
+    },
+    {
+      "category": "Mean_Velocity_Contours",
+      "stem": "mean_transverse_velocity",
+      "files": [
+        "Mean_Velocity_Contours/mean_transverse_velocity.pdf",
+        "Mean_Velocity_Contours/mean_transverse_velocity.svg",
+        "Mean_Velocity_Contours/mean_transverse_velocity.png"
+      ]
+    },
+    {
+      "category": "Mean_Velocity_Contours",
+      "stem": "magnitude_mean_vector",
+      "files": [
+        "Mean_Velocity_Contours/magnitude_mean_vector.pdf",
+        "Mean_Velocity_Contours/magnitude_mean_vector.svg",
+        "Mean_Velocity_Contours/magnitude_mean_vector.png"
+      ]
+    },
+    {
+      "category": "Mean_Velocity_Contours",
+      "stem": "mean_instantaneous_velocity_magnitude",
+      "files": [
+        "Mean_Velocity_Contours/mean_instantaneous_velocity_magnitude.pdf",
+        "Mean_Velocity_Contours/mean_instantaneous_velocity_magnitude.svg",
+        "Mean_Velocity_Contours/mean_instantaneous_velocity_magnitude.png"
+      ]
+    },
+    {
+      "category": "Fluctuations",
+      "stem": "axial_RMS",
+      "files": [
+        "Fluctuations/axial_RMS.pdf",
+        "Fluctuations/axial_RMS.svg",
+        "Fluctuations/axial_RMS.png"
+      ]
+    },
+    {
+      "category": "Fluctuations",
+      "stem": "transverse_RMS",
+      "files": [
+        "Fluctuations/transverse_RMS.pdf",
+        "Fluctuations/transverse_RMS.svg",
+        "Fluctuations/transverse_RMS.png"
+      ]
+    },
+    {
+      "category": "Fluctuations",
+      "stem": "axial_transverse_covariance",
+      "files": [
+        "Fluctuations/axial_transverse_covariance.pdf",
+        "Fluctuations/axial_transverse_covariance.svg",
+        "Fluctuations/axial_transverse_covariance.png"
+      ]
+    },
+    {
+      "category": "Fluctuations",
+      "stem": "correlation",
+      "files": [
+        "Fluctuations/correlation.pdf",
+        "Fluctuations/correlation.svg",
+        "Fluctuations/correlation.png"
+      ]
+    },
+    {
+      "category": "Velocity_Profiles",
+      "stem": "axial_profile",
+      "files": [
+        "Velocity_Profiles/axial_profile.pdf",
+        "Velocity_Profiles/axial_profile.svg",
+        "Velocity_Profiles/axial_profile.png"
+      ]
+    },
+    {
+      "category": "Velocity_Profiles",
+      "stem": "transverse_axial_velocity_profiles",
+      "files": [
+        "Velocity_Profiles/transverse_axial_velocity_profiles.pdf",
+        "Velocity_Profiles/transverse_axial_velocity_profiles.svg",
+        "Velocity_Profiles/transverse_axial_velocity_profiles.png"
+      ]
+    },
+    {
+      "category": "Velocity_Profiles",
+      "stem": "transverse_velocity_profiles",
+      "files": [
+        "Velocity_Profiles/transverse_velocity_profiles.pdf",
+        "Velocity_Profiles/transverse_velocity_profiles.svg",
+        "Velocity_Profiles/transverse_velocity_profiles.png"
+      ]
+    },
+    {
+      "category": "Gaussian_Profiles",
+      "stem": "gaussian_profiles_combined",
+      "files": [
+        "Gaussian_Profiles/gaussian_profiles_combined.pdf",
+        "Gaussian_Profiles/gaussian_profiles_combined.svg",
+        "Gaussian_Profiles/gaussian_profiles_combined.png"
+      ]
+    },
+    {
+      "category": "Half_Width",
+      "stem": "gaussian_half_width_downstream",
+      "files": [
+        "Half_Width/gaussian_half_width_downstream.pdf",
+        "Half_Width/gaussian_half_width_downstream.svg",
+        "Half_Width/gaussian_half_width_downstream.png"
+      ]
+    },
+    {
+      "category": "Distributions",
+      "stem": "axial_velocity_pdf",
+      "files": [
+        "Distributions/axial_velocity_pdf.pdf",
+        "Distributions/axial_velocity_pdf.svg",
+        "Distributions/axial_velocity_pdf.png"
+      ]
+    },
+    {
+      "category": "Distributions",
+      "stem": "transverse_velocity_pdf",
+      "files": [
+        "Distributions/transverse_velocity_pdf.pdf",
+        "Distributions/transverse_velocity_pdf.svg",
+        "Distributions/transverse_velocity_pdf.png"
+      ]
+    },
+    {
+      "category": "Methods",
+      "stem": "axis_fit",
+      "files": [
+        "Methods/axis_fit.pdf",
+        "Methods/axis_fit.svg",
+        "Methods/axis_fit.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1_axial_velocity",
+      "files": [
+        "Instantaneous_Fields/frame_1_axial_velocity.pdf",
+        "Instantaneous_Fields/frame_1_axial_velocity.svg",
+        "Instantaneous_Fields/frame_1_axial_velocity.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1_transverse_velocity",
+      "files": [
+        "Instantaneous_Fields/frame_1_transverse_velocity.pdf",
+        "Instantaneous_Fields/frame_1_transverse_velocity.svg",
+        "Instantaneous_Fields/frame_1_transverse_velocity.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1_velocity_magnitude",
+      "files": [
+        "Instantaneous_Fields/frame_1_velocity_magnitude.pdf",
+        "Instantaneous_Fields/frame_1_velocity_magnitude.svg",
+        "Instantaneous_Fields/frame_1_velocity_magnitude.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1_quiver",
+      "files": [
+        "Instantaneous_Fields/frame_1_quiver.pdf",
+        "Instantaneous_Fields/frame_1_quiver.svg",
+        "Instantaneous_Fields/frame_1_quiver.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1076_axial_velocity",
+      "files": [
+        "Instantaneous_Fields/frame_1076_axial_velocity.pdf",
+        "Instantaneous_Fields/frame_1076_axial_velocity.svg",
+        "Instantaneous_Fields/frame_1076_axial_velocity.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1076_transverse_velocity",
+      "files": [
+        "Instantaneous_Fields/frame_1076_transverse_velocity.pdf",
+        "Instantaneous_Fields/frame_1076_transverse_velocity.svg",
+        "Instantaneous_Fields/frame_1076_transverse_velocity.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1076_velocity_magnitude",
+      "files": [
+        "Instantaneous_Fields/frame_1076_velocity_magnitude.pdf",
+        "Instantaneous_Fields/frame_1076_velocity_magnitude.svg",
+        "Instantaneous_Fields/frame_1076_velocity_magnitude.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_1076_quiver",
+      "files": [
+        "Instantaneous_Fields/frame_1076_quiver.pdf",
+        "Instantaneous_Fields/frame_1076_quiver.svg",
+        "Instantaneous_Fields/frame_1076_quiver.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_2151_axial_velocity",
+      "files": [
+        "Instantaneous_Fields/frame_2151_axial_velocity.pdf",
+        "Instantaneous_Fields/frame_2151_axial_velocity.svg",
+        "Instantaneous_Fields/frame_2151_axial_velocity.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_2151_transverse_velocity",
+      "files": [
+        "Instantaneous_Fields/frame_2151_transverse_velocity.pdf",
+        "Instantaneous_Fields/frame_2151_transverse_velocity.svg",
+        "Instantaneous_Fields/frame_2151_transverse_velocity.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_2151_velocity_magnitude",
+      "files": [
+        "Instantaneous_Fields/frame_2151_velocity_magnitude.pdf",
+        "Instantaneous_Fields/frame_2151_velocity_magnitude.svg",
+        "Instantaneous_Fields/frame_2151_velocity_magnitude.png"
+      ]
+    },
+    {
+      "category": "Instantaneous_Fields",
+      "stem": "frame_2151_quiver",
+      "files": [
+        "Instantaneous_Fields/frame_2151_quiver.pdf",
+        "Instantaneous_Fields/frame_2151_quiver.svg",
+        "Instantaneous_Fields/frame_2151_quiver.png"
+      ]
+    }
+  ],
+  "total_figure_count": 28,
+  "one_half_width": "Half_Width/gaussian_half_width_downstream.pdf",
+  "half_width_definition": "b_G=sigma sqrt(2 ln 2), fitted Gaussian velocity excess above fitted background C",
+  "files": [
+    "Analysis_Code/analyse.py",
+    "Analysis_Code/calibrated.py",
+    "Analysis_Code/downstream_analysis.py",
+    "Analysis_Code/gaussian_spreading.py",
+    "Analysis_Code/notebook_content.py",
+    "Analysis_Code/plotting.py",
+    "Analysis_Code/workflow.py",
+    "Data/flag_0_statistics.npz",
+    "Data/flag_1_statistics.npz",
+    "Data/flag_population_sensitivity.csv",
+    "Data/original_lab_statistics.npz",
+    "Data/spatial_statistics.csv",
+    "Data/station_samples.npz",
+    "Data/stations.csv",
+    "Data/statistics.npz",
+    "Data/vector_comparison.csv",
+    "Distributions/axial_velocity_pdf.pdf",
+    "Distributions/axial_velocity_pdf.png",
+    "Distributions/axial_velocity_pdf.svg",
+    "Distributions/transverse_velocity_pdf.pdf",
+    "Distributions/transverse_velocity_pdf.png",
+    "Distributions/transverse_velocity_pdf.svg",
+    "Fluctuations/axial_RMS.pdf",
+    "Fluctuations/axial_RMS.png",
+    "Fluctuations/axial_RMS.svg",
+    "Fluctuations/axial_transverse_covariance.pdf",
+    "Fluctuations/axial_transverse_covariance.png",
+    "Fluctuations/axial_transverse_covariance.svg",
+    "Fluctuations/correlation.pdf",
+    "Fluctuations/correlation.png",
+    "Fluctuations/correlation.svg",
+    "Fluctuations/transverse_RMS.pdf",
+    "Fluctuations/transverse_RMS.png",
+    "Fluctuations/transverse_RMS.svg",
+    "Gaussian_Profiles/gaussian_profiles_combined.csv",
+    "Gaussian_Profiles/gaussian_profiles_combined.npz",
+    "Gaussian_Profiles/gaussian_profiles_combined.pdf",
+    "Gaussian_Profiles/gaussian_profiles_combined.png",
+    "Gaussian_Profiles/gaussian_profiles_combined.svg",
+    "Gaussian_Profiles/profile_centring.csv",
+    "Gaussian_Profiles/selected_fit_parameters.csv",
+    "Half_Width/gaussian_half_width.csv",
+    "Half_Width/gaussian_half_width_downstream.pdf",
+    "Half_Width/gaussian_half_width_downstream.png",
+    "Half_Width/gaussian_half_width_downstream.svg",
+    "Instantaneous_Fields/frame_1.npz",
+    "Instantaneous_Fields/frame_1076.npz",
+    "Instantaneous_Fields/frame_1076_axial_velocity.pdf",
+    "Instantaneous_Fields/frame_1076_axial_velocity.png",
+    "Instantaneous_Fields/frame_1076_axial_velocity.svg",
+    "Instantaneous_Fields/frame_1076_quiver.pdf",
+    "Instantaneous_Fields/frame_1076_quiver.png",
+    "Instantaneous_Fields/frame_1076_quiver.svg",
+    "Instantaneous_Fields/frame_1076_transverse_velocity.pdf",
+    "Instantaneous_Fields/frame_1076_transverse_velocity.png",
+    "Instantaneous_Fields/frame_1076_transverse_velocity.svg",
+    "Instantaneous_Fields/frame_1076_velocity_magnitude.pdf",
+    "Instantaneous_Fields/frame_1076_velocity_magnitude.png",
+    "Instantaneous_Fields/frame_1076_velocity_magnitude.svg",
+    "Instantaneous_Fields/frame_1_axial_velocity.pdf",
+    "Instantaneous_Fields/frame_1_axial_velocity.png",
+    "Instantaneous_Fields/frame_1_axial_velocity.svg",
+    "Instantaneous_Fields/frame_1_quiver.pdf",
+    "Instantaneous_Fields/frame_1_quiver.png",
+    "Instantaneous_Fields/frame_1_quiver.svg",
+    "Instantaneous_Fields/frame_1_transverse_velocity.pdf",
+    "Instantaneous_Fields/frame_1_transverse_velocity.png",
+    "Instantaneous_Fields/frame_1_transverse_velocity.svg",
+    "Instantaneous_Fields/frame_1_velocity_magnitude.pdf",
+    "Instantaneous_Fields/frame_1_velocity_magnitude.png",
+    "Instantaneous_Fields/frame_1_velocity_magnitude.svg",
+    "Instantaneous_Fields/frame_2151.npz",
+    "Instantaneous_Fields/frame_2151_axial_velocity.pdf",
+    "Instantaneous_Fields/frame_2151_axial_velocity.png",
+    "Instantaneous_Fields/frame_2151_axial_velocity.svg",
+    "Instantaneous_Fields/frame_2151_quiver.pdf",
+    "Instantaneous_Fields/frame_2151_quiver.png",
+    "Instantaneous_Fields/frame_2151_quiver.svg",
+    "Instantaneous_Fields/frame_2151_transverse_velocity.pdf",
+    "Instantaneous_Fields/frame_2151_transverse_velocity.png",
+    "Instantaneous_Fields/frame_2151_transverse_velocity.svg",
+    "Instantaneous_Fields/frame_2151_velocity_magnitude.pdf",
+    "Instantaneous_Fields/frame_2151_velocity_magnitude.png",
+    "Instantaneous_Fields/frame_2151_velocity_magnitude.svg",
+    "Mean_Velocity_Contours/magnitude_mean_vector.pdf",
+    "Mean_Velocity_Contours/magnitude_mean_vector.png",
+    "Mean_Velocity_Contours/magnitude_mean_vector.svg",
+    "Mean_Velocity_Contours/mean_axial_velocity.pdf",
+    "Mean_Velocity_Contours/mean_axial_velocity.png",
+    "Mean_Velocity_Contours/mean_axial_velocity.svg",
+    "Mean_Velocity_Contours/mean_instantaneous_velocity_magnitude.pdf",
+    "Mean_Velocity_Contours/mean_instantaneous_velocity_magnitude.png",
+    "Mean_Velocity_Contours/mean_instantaneous_velocity_magnitude.svg",
+    "Mean_Velocity_Contours/mean_transverse_velocity.pdf",
+    "Mean_Velocity_Contours/mean_transverse_velocity.png",
+    "Mean_Velocity_Contours/mean_transverse_velocity.svg",
+    "Methods/alignment_configuration.json",
+    "Methods/axis_fit.pdf",
+    "Methods/axis_fit.png",
+    "Methods/axis_fit.svg",
+    "Methods/captions.tex",
+    "Methods/configuration.json",
+    "Methods/extracted_centres.csv",
+    "Methods/fit_interval_sensitivity.csv",
+    "Methods/gaussian_configuration.json",
+    "Methods/manifest.json",
+    "Methods/methods.tex",
+    "Methods/source_manifest.json",
+    "Methods/summary.json",
+    "Methods/transformation.json",
+    "Methods/validation.json",
+    "Notebook/New_Setup_analysis.ipynb",
+    "README.md",
+    "Velocity_Profiles/axial_profile.csv",
+    "Velocity_Profiles/axial_profile.pdf",
+    "Velocity_Profiles/axial_profile.png",
+    "Velocity_Profiles/axial_profile.svg",
+    "Velocity_Profiles/transverse_axial_velocity_profiles.pdf",
+    "Velocity_Profiles/transverse_axial_velocity_profiles.png",
+    "Velocity_Profiles/transverse_axial_velocity_profiles.svg",
+    "Velocity_Profiles/transverse_profiles.csv",
+    "Velocity_Profiles/transverse_velocity_profiles.pdf",
+    "Velocity_Profiles/transverse_velocity_profiles.png",
+    "Velocity_Profiles/transverse_velocity_profiles.svg",
+    "run_analysis.py"
+  ]
+}

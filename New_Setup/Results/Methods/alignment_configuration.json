@@ -1,0 +1,60 @@
+{
+  "fit_basis_lab_to_axis_search": [
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "direction_status": "User confirmed PZT droplet motion is right-to-left with slight downward inclination. The measured centre positions determine its inclination; no ZNMF data or prediction is involved.",
+  "fit_interval_downstream_mm": [
+    5,
+    22
+  ],
+  "sensitivity_intervals_downstream_mm": [
+    [
+      2,
+      15
+    ],
+    [
+      5,
+      18
+    ],
+    [
+      5,
+      22
+    ],
+    [
+      8,
+      24
+    ],
+    [
+      10,
+      25
+    ],
+    [
+      5,
+      24
+    ]
+  ],
+  "minimum_positive_peak_m_s": 0.5,
+  "minimum_connected_halfmax_native_nodes": 7,
+  "transverse_stations_y_p_mm": [
+    2,
+    5,
+    10,
+    15,
+    20,
+    23
+  ],
+  "report_crop_margin_mm": 2.0,
+  "report_crop_rounding_mm": 0.5,
+  "origin": "Axis intersection with the first supported native plane in the measured-motion search direction; not atomiser surface",
+  "transformation": "One total rigid orthonormal transform applied to original coordinates, both velocity components and covariance tensor",
+  "calibration": "5 um/pixel,25 us,already applied; never rescale saved statistics",
+  "axis_estimator": "Gaussian_profile_centres",
+  "centering_definition": "One straight axis from reliable Gaussian centres defines field y=0; individual transverse comparisons subtract their own Gaussian centre. No field rows are shifted."
+}

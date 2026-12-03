@@ -1,0 +1,30 @@
+{
+  "raw": {
+    "sha256": "759c817aa1b1842f7a85878e99276ddc009c975c1030f6456b31a21ba7003e3c",
+    "size": 1325002552,
+    "mtime_ns": 1796259192473667500
+  },
+  "retained_original_lab_statistics_sha256": "836ece2d2faa020c74988409683a339e659523e7f914f223eee52264f278252a",
+  "retained_calibrated_statistics_sha256": "29ee533adb811d0c246e3a583ab212c6258ba2b6549aa76af85182320f544ed3",
+  "current_reusable_code": {
+    "Analysis_Code/analyse.py": "de0ed42b86a1dfbaa02816d1ca32d0176403ac251bac7df85dfa1ed2c60915ee",
+    "Analysis_Code/calibrated.py": "dc109a588512b71a2fa5e15e1585a04bf6ff0db592fee4d23f382390c8f4af13",
+    "Analysis_Code/downstream_analysis.py": "69f2f2ed95864e972ea0ec818afcbd73bf90dfe2440201f0aaeb9edd380b5465",
+    "Analysis_Code/gaussian_spreading.py": "3053a8c3a5c954272c0353454d58d7406e785452715040b4991a2876a2d199fd",
+    "Analysis_Code/plotting.py": "69fd8220766f6e68318d4e17785d59d6a7daec965307623410a3fdf46103e4c0",
+    "Analysis_Code/workflow.py": "fcc877e254843bc19c6cbc8bc1c121be6043bb5e2c3c7dcd7cdba0d73c076ec3"
+  },
+  "entry_point": "run_analysis.py",
+  "configuration_sha256": "6efd4a5b7f2434b0022e530a0489fb6dfbe0b5b66d46d987a99c4bf4cbabf34a",
+  "scope": "Current New_Setup only; source HDF5 unchanged; single Gaussian half-width result.",
+  "current_statistics_sha256": "1ae3ef90151fc57a46d9ccf40f203771d74f01fae23e85dd95dc965f8662794f",
+  "current_code_sha256": {
+    "analyse.py": "ebdc22f038c17b44cf83d148383e441b7089587c625f9e5bb82c18c34884db81",
+    "calibrated.py": "dc109a588512b71a2fa5e15e1585a04bf6ff0db592fee4d23f382390c8f4af13",
+    "downstream_analysis.py": "69f2f2ed95864e972ea0ec818afcbd73bf90dfe2440201f0aaeb9edd380b5465",
+    "gaussian_spreading.py": "bfc4bfdab29576b144065b33719fd429c397a959dde0605434712df7a964d84d",
+    "notebook_content.py": "be5dac29ee02633c2de19634002cd1e83c3394af7d01623717688263a193b527",
+    "plotting.py": "69fd8220766f6e68318d4e17785d59d6a7daec965307623410a3fdf46103e4c0",
+    "workflow.py": "8020c8b8bb9f9f0dc0650cd685aa0d9b06a117dc87ea9eaf9652f016dd8466ce"
+  }
+}

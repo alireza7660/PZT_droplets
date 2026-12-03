@@ -1,0 +1,113 @@
+{
+  "input_unchanged": true,
+  "calibration_applied_once_before_statistics": true,
+  "exporter_mean_comparison": {
+    "mean_V": 1.2434497875801753e-14,
+    "mean_U": 7.216449660063518e-16
+  },
+  "rigid_rotation_det_plus_one": true,
+  "inverse_positions_and_components": true,
+  "vector_magnitude_preserved": true,
+  "covariance_trace_and_eigenvalues_preserved": true,
+  "original_counts_and_support_preserved": true,
+  "crop_inside_measured_support": true,
+  "instantaneous_components_rotated": true,
+  "PDF_integrals_unity": true,
+  "negative_values_retained": true,
+  "independent_native_station_time_series_checks": [
+    {
+      "station": "S1",
+      "N": 2151,
+      "maximum_error": 1.1102230246251565e-15
+    },
+    {
+      "station": "S2",
+      "N": 2151,
+      "maximum_error": 8.881784197001252e-16
+    },
+    {
+      "station": "S3",
+      "N": 2151,
+      "maximum_error": 4.440892098500626e-15
+    },
+    {
+      "station": "S4",
+      "N": 2151,
+      "maximum_error": 2.220446049250313e-16
+    },
+    {
+      "station": "S5",
+      "N": 2151,
+      "maximum_error": 3.9968028886505635e-15
+    }
+  ],
+  "executed_notebook_verified": true,
+  "PDF_SVG_and_600dpi_PNG_verified": true,
+  "visual_review": "Inspected axial/transverse contours, both RMS fields, axial profile and quiver. Horizontal right-to-left plume; rectangular measured support; no exterior corner wedges. Quiver key corrected inside axes.",
+  "single_flat_results_folder_verified": true,
+  "categorised_package": {
+    "categorised_paths_verified": true,
+    "one_Gaussian_half_width": true,
+    "Gaussian_centres_zero": true,
+    "original_counts_preserved": true,
+    "rotation_consistent": true,
+    "all_figures_PDF_SVG_600dpi_PNG": true
+  },
+  "categorisation_audit": {
+    "removed_generated_file_count": 148,
+    "categorised_moved_file_count": 121,
+    "retained_data_and_instantaneous_files_hash_verified": [
+      "Data/flag_0_statistics.npz",
+      "Data/flag_1_statistics.npz",
+      "Data/flag_population_sensitivity.csv",
+      "Instantaneous_Fields/frame_1.npz",
+      "Instantaneous_Fields/frame_1076.npz",
+      "Instantaneous_Fields/frame_1076_axial_velocity.pdf",
+      "Instantaneous_Fields/frame_1076_axial_velocity.png",
+      "Instantaneous_Fields/frame_1076_axial_velocity.svg",
+      "Instantaneous_Fields/frame_1076_quiver.pdf",
+      "Instantaneous_Fields/frame_1076_quiver.png",
+      "Instantaneous_Fields/frame_1076_quiver.svg",
+      "Instantaneous_Fields/frame_1076_transverse_velocity.pdf",
+      "Instantaneous_Fields/frame_1076_transverse_velocity.png",
+      "Instantaneous_Fields/frame_1076_transverse_velocity.svg",
+      "Instantaneous_Fields/frame_1076_velocity_magnitude.pdf",
+      "Instantaneous_Fields/frame_1076_velocity_magnitude.png",
+      "Instantaneous_Fields/frame_1076_velocity_magnitude.svg",
+      "Instantaneous_Fields/frame_1_axial_velocity.pdf",
+      "Instantaneous_Fields/frame_1_axial_velocity.png",
+      "Instantaneous_Fields/frame_1_axial_velocity.svg",
+      "Instantaneous_Fields/frame_1_quiver.pdf",
+      "Instantaneous_Fields/frame_1_quiver.png",
+      "Instantaneous_Fields/frame_1_quiver.svg",
+      "Instantaneous_Fields/frame_1_transverse_velocity.pdf",
+      "Instantaneous_Fields/frame_1_transverse_velocity.png",
+      "Instantaneous_Fields/frame_1_transverse_velocity.svg",
+      "Instantaneous_Fields/frame_1_velocity_magnitude.pdf",
+      "Instantaneous_Fields/frame_1_velocity_magnitude.png",
+      "Instantaneous_Fields/frame_1_velocity_magnitude.svg",
+      "Instantaneous_Fields/frame_2151.npz",
+      "Instantaneous_Fields/frame_2151_axial_velocity.pdf",
+      "Instantaneous_Fields/frame_2151_axial_velocity.png",
+      "Instantaneous_Fields/frame_2151_axial_velocity.svg",
+      "Instantaneous_Fields/frame_2151_quiver.pdf",
+      "Instantaneous_Fields/frame_2151_quiver.png",
+      "Instantaneous_Fields/frame_2151_quiver.svg",
+      "Instantaneous_Fields/frame_2151_transverse_velocity.pdf",
+      "Instantaneous_Fields/frame_2151_transverse_velocity.png",
+      "Instantaneous_Fields/frame_2151_transverse_velocity.svg",
+      "Instantaneous_Fields/frame_2151_velocity_magnitude.pdf",
+      "Instantaneous_Fields/frame_2151_velocity_magnitude.png",
+      "Instantaneous_Fields/frame_2151_velocity_magnitude.svg",
+      "Data/original_lab_statistics.npz",
+      "Data/spatial_statistics.csv",
+      "Data/station_samples.npz",
+      "Data/stations.csv",
+      "Data/statistics.npz",
+      "Data/vector_comparison.csv"
+    ],
+    "one_half_width_figure_and_table": true,
+    "executed_notebook_has_one_half_width_plot": true,
+    "alternative_width_files_absent": true
+  }
+}

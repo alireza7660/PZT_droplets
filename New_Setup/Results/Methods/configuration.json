@@ -1,0 +1,186 @@
+{
+  "conditions": [
+    {
+      "id": "New_Setup_Cam1",
+      "path": "../New_Setup_Cam1.h5"
+    }
+  ],
+  "analysis_status": "calibrated_PZT_droplet_measurements",
+  "components": [
+    "us",
+    "vs"
+  ],
+  "confirmed_spatial_calibration_um_per_pixel": 5.0,
+  "confirmed_pulse_separation_seconds": 2.5e-05,
+  "conditional_displacement_to_velocity_m_per_s_per_pixel": 0.2,
+  "calibration_source": "User confirmed 5 um/pixel for New_Setup, pulse separation and other processing settings unchanged at 25 us.",
+  "confirmed_physical_convention": {
+    "u": "original laboratory horizontal velocity, rightwards positive",
+    "v": "original laboratory vertical velocity, upwards positive",
+    "x": "horizontal/rightwards",
+    "y": "vertical/upwards",
+    "plume_axial": "positive along right-to-left droplet motion; levelled presentation remains horizontal and leftward"
+  },
+  "conditional_image_displacement_mapping": {
+    "u_m_s": "+0.200 us",
+    "v_m_s": "+0.200 vs"
+  },
+  "coordinate_scale": 0.005,
+  "coordinate_unit": "mm",
+  "velocity_scale": 0.2,
+  "velocity_unit": "m/s",
+  "component_mapping": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "coordinate_mapping": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "transform": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "origin": [
+    0,
+    0
+  ],
+  "mapping_verified": false,
+  "storage_units_verified": false,
+  "vertical_sign_verified": false,
+  "mapping_note": "Inherited us/vs horizontal/right-positive and vertical/up-positive displacement convention, matching exporter means. User confirmed PZT droplets travel right-to-left with slight downward inclination; this direction defines the plume-aligned axial frame.",
+  "origin_definition": "Exported (0,0) image reference retained; x horizontal/rightward and y vertical/upward; no atomiser-centred origin",
+  "working_assumptions": [
+    "Inherited us/vs horizontal/vertical displacement interpretation; original stored signs retained.",
+    "Exported coordinates scaled by 0.005 mm/pixel from exported (0,0), not atomiser surface.",
+    "Finite-pair population without flag-code rejection; meanings of flag codes remain unverified."
+  ],
+  "sign_evidence": "ZNMF reverses its horizontal downstream axis, not PZT vertical motion. Nearby VMARF TIFFs are 2048x1536 calibration/droplet images, not linked PZT vector displays. No independent vs sign evidence found.",
+  "valid_flag_values": null,
+  "flag_definition_source": null,
+  "minimum_samples": 2,
+  "representative_quantiles": [
+    0,
+    0.5,
+    1
+  ],
+  "quiver_stride": 4,
+  "contour_levels": 41,
+  "primary_velocity_contours": [
+    "mean_u",
+    "mean_v"
+  ],
+  "supplementary_velocity_magnitude_figures": [
+    "magnitude_mean_vector",
+    "mean_instantaneous_velocity_magnitude"
+  ],
+  "histogram_bins": 50,
+  "stations": [
+    {
+      "id": "S1",
+      "row": 190,
+      "column": 8
+    },
+    {
+      "id": "S2",
+      "row": 177,
+      "column": 40
+    },
+    {
+      "id": "S3",
+      "row": 162,
+      "column": 71
+    },
+    {
+      "id": "S4",
+      "row": 169,
+      "column": 40
+    },
+    {
+      "id": "S5",
+      "row": 185,
+      "column": 40
+    }
+  ],
+  "profile_rows": [
+    190,
+    177,
+    162
+  ],
+  "verification_vectors": [
+    {
+      "frame": "1",
+      "row": 190,
+      "column": 8
+    },
+    {
+      "frame": "1",
+      "row": 177,
+      "column": 40
+    },
+    {
+      "frame": "1",
+      "row": 162,
+      "column": 71
+    },
+    {
+      "frame": "1076",
+      "row": 190,
+      "column": 8
+    },
+    {
+      "frame": "1076",
+      "row": 177,
+      "column": 40
+    },
+    {
+      "frame": "1076",
+      "row": 162,
+      "column": 71
+    },
+    {
+      "frame": "2151",
+      "row": 190,
+      "column": 8
+    },
+    {
+      "frame": "2151",
+      "row": 177,
+      "column": 40
+    },
+    {
+      "frame": "2151",
+      "row": 162,
+      "column": 71
+    }
+  ],
+  "output": ".",
+  "notes": "New independent experiment; 5 um/pixel, 25 us; previous numerical data and calibrations are not reused.",
+  "axial_contour_display": "full_field_signed",
+  "signed_contour_zero_level": true,
+  "signed_contour_normalization": "symmetric_linear",
+  "signed_contour_levels": "uniform",
+  "mean_component_limits": "own maximum absolute ensemble value; exclude flag diagnostics",
+  "station_selection": "Three native columns at approximately 10%, 50%, 90% of downstream support; row of maximum negative-us projection at each, plus two +/-8-row offset points at the middle station. No spatial averaging.",
+  "direction_confirmed_by_user": "Right-to-left and slightly downward",
+  "output_layout": "categorised",
+  "rebuild_command": ".\\.venv\\Scripts\\python.exe New_Setup/Results/run_analysis.py"
+}

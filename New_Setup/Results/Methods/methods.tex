@@ -1,0 +1,20 @@
+\section{PZT droplet measurements and one Gaussian half-width}
+PZT droplets move right-to-left. Calibration is 5 micrometres/pixel and pulse separation 25 microseconds,
+giving 0.200 m/s per pixel displacement, applied once before statistics. The finite paired us/vs population
+is retained without assigning validity to flag codes. Signed velocities and native support are preserved.
+One rigid coordinate and vector rotation levels the plume; covariance transforms as $QCQ^T$.
+The measurement reference plane is not the atomiser surface. Axial $U$ is positive leftward and transverse $V$ upward.
+Gaussian transverse velocity profiles are fitted by $U=C+A\exp[-(y-\mu)^2/(2\sigma^2)]$.
+The only reported half-width is $b_G=\sigma\sqrt{2\ln2}$, relative to the fitted background $C$.
+Fit acceptance requires supported half-maximum locations, converged non-bound parameters,
+$R^2\ge0.95$, RMSE/$A\le0.1$ and maximum residual/$A\le0.25$.
+Unacceptable estimates are missing in the half-width table and curve. The combined profile chart retains the diagnostic fits at 2 and 5 mm,
+where measured profiles have two peaks. For comparison, profile coordinates are centred by subtracting the fitted $\mu(s)$;
+all displayed Gaussian peaks are at zero, with original centre offsets retained. The measured field is not warped or symmetrised.
+
+The field reference $y=0$ is one straight axis fitted to reliable Gaussian profile centres
+in the configured 5--22 mm downstream fitting interval. Positions and vectors undergo
+one rigid transformation; individual field rows are never shifted. The downward-left
+axis inclination is 5.194936 degrees. In transverse comparison plots only, the fitted local
+centre is subtracted from the profile coordinate; original field coordinates and offsets
+are exported for inversion. Spatial axis labels remain $x$ (mm) and $y$ (mm).

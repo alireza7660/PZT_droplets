@@ -1,0 +1,769 @@
+{
+  "input": "C:\\Users\\LabAdmin\\OneDrive - Monash University\\Desktop\\Inhaler Project\\PZT_droplets\\New_Setup\\New_Setup_Cam1.h5",
+  "input_sha256": "759c817aa1b1842f7a85878e99276ddc009c975c1030f6456b31a21ba7003e3c",
+  "frames": 2151,
+  "native_shape": [
+    319,
+    80
+  ],
+  "N_range": [
+    2151,
+    2151
+  ],
+  "calibration_um_per_pixel": 5.0,
+  "pulse_separation_us": 25.0,
+  "velocity_factor_m_s_per_pixel": 0.19999999999999998,
+  "direction": "User-confirmed PZT droplets right-to-left, slightly downward; corrected presentation stays right-to-left",
+  "fit": {
+    "requested_interval_mm": [
+      5,
+      22
+    ],
+    "actual_interval_mm": [
+      6.032449326070228,
+      21.770348071784397
+    ],
+    "centres": 50,
+    "slope": -0.09091801272147305,
+    "intercept_mm": 12.382410825484433,
+    "downward_angle_from_left_horizontal_deg": 5.194935899504067,
+    "residual_RMS_mm": 0.004673611186894464,
+    "residual_max_abs_mm": 0.013748368135027889,
+    "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares",
+    "Gaussian_centres_lab": [
+      {
+        "seed_native_column": 60,
+        "seed_s_mm": 6.125132332807198,
+        "seed_profile_centre_y_mm": -0.3924253147394237,
+        "lab_x_mm": 19.402550673929774,
+        "lab_y_mm": 11.829109907650912,
+        "downstream_lab_x_distance_mm": 6.032449326070228,
+        "R_squared": 0.9596100881279528
+      },
+      {
+        "seed_native_column": 59,
+        "seed_s_mm": 6.4475077187444185,
+        "seed_profile_centre_y_mm": -0.3790224744806384,
+        "lab_x_mm": 19.080926634748458,
+        "lab_y_mm": 11.803351355559075,
+        "downstream_lab_x_distance_mm": 6.354073365251544,
+        "R_squared": 0.9635561384265684
+      },
+      {
+        "seed_native_column": 58,
+        "seed_s_mm": 6.76988310468164,
+        "seed_profile_centre_y_mm": -0.3648632543160476,
+        "lab_x_mm": 18.759210944053034,
+        "lab_y_mm": 11.778343610074742,
+        "downstream_lab_x_distance_mm": 6.675789055946968,
+        "R_squared": 0.9681704040434909
+      },
+      {
+        "seed_native_column": 57,
+        "seed_s_mm": 7.092258490618861,
+        "seed_profile_centre_y_mm": -0.35437754762727164,
+        "lab_x_mm": 18.43794037765236,
+        "lab_y_mm": 11.749689418975949,
+        "downstream_lab_x_distance_mm": 6.997059622347642,
+        "R_squared": 0.9744262221955007
+      },
+      {
+        "seed_native_column": 56,
+        "seed_s_mm": 7.414633876556082,
+        "seed_profile_centre_y_mm": -0.3463048824368448,
+        "lab_x_mm": 18.116962202555605,
+        "lab_y_mm": 11.71863996659743,
+        "downstream_lab_x_distance_mm": 7.318037797444397,
+        "R_squared": 0.9797117157161745
+      },
+      {
+        "seed_native_column": 55,
+        "seed_s_mm": 7.737009262493303,
+        "seed_profile_centre_y_mm": -0.33774093814611406,
+        "lab_x_mm": 17.79592449854614,
+        "lab_y_mm": 11.688078173385694,
+        "downstream_lab_x_distance_mm": 7.639075501453863,
+        "R_squared": 0.9839932005365613
+      },
+      {
+        "seed_native_column": 54,
+        "seed_s_mm": 8.059384648430525,
+        "seed_profile_centre_y_mm": -0.33071045106674224,
+        "lab_x_mm": 17.475072605495097,
+        "lab_y_mm": 11.655994222065614,
+        "downstream_lab_x_distance_mm": 7.959927394504906,
+        "R_squared": 0.9881889189411541
+      },
+      {
+        "seed_native_column": 53,
+        "seed_s_mm": 8.381760034367742,
+        "seed_profile_centre_y_mm": -0.32304491187430373,
+        "lab_x_mm": 17.15414376237274,
+        "lab_y_mm": 11.624540643550178,
+        "downstream_lab_x_distance_mm": 8.280856237627262,
+        "R_squared": 0.9916100186401502
+      },
+      {
+        "seed_native_column": 52,
+        "seed_s_mm": 8.704135420304963,
+        "seed_profile_centre_y_mm": -0.31485579489471677,
+        "lab_x_mm": 16.833151476664753,
+        "lab_y_mm": 11.59360678489921,
+        "downstream_lab_x_distance_mm": 8.60184852333525,
+        "R_squared": 0.9941041350872436
+      },
+      {
+        "seed_native_column": 51,
+        "seed_s_mm": 9.026510806242184,
+        "seed_profile_centre_y_mm": -0.30329614981820036,
+        "lab_x_mm": 16.51175077978529,
+        "lab_y_mm": 11.56601861899672,
+        "downstream_lab_x_distance_mm": 8.92324922021471,
+        "R_squared": 0.9954691184804828
+      },
+      {
+        "seed_native_column": 50,
+        "seed_s_mm": 9.348886192179405,
+        "seed_profile_centre_y_mm": -0.29172219076489736,
+        "lab_x_mm": 16.190348348463075,
+        "lab_y_mm": 11.538444661600124,
+        "downstream_lab_x_distance_mm": 9.244651651536927,
+        "R_squared": 0.9965939763113996
+      },
+      {
+        "seed_native_column": 49,
+        "seed_s_mm": 9.671261578116626,
+        "seed_profile_centre_y_mm": -0.2806279188292158,
+        "lab_x_mm": 15.869004041438307,
+        "lab_y_mm": 11.51039455160524,
+        "downstream_lab_x_distance_mm": 9.565995958561695,
+        "R_squared": 0.997389247082917
+      },
+      {
+        "seed_native_column": 48,
+        "seed_s_mm": 9.993636964053849,
+        "seed_profile_centre_y_mm": -0.2707353272878783,
+        "lab_x_mm": 15.547805343553549,
+        "lab_y_mm": 11.481151615659725,
+        "downstream_lab_x_distance_mm": 9.887194656446454,
+        "R_squared": 0.9982673532745407
+      },
+      {
+        "seed_native_column": 47,
+        "seed_s_mm": 10.316012349991068,
+        "seed_profile_centre_y_mm": -0.2613801621813513,
+        "lab_x_mm": 15.226671766312656,
+        "lab_y_mm": 11.451375213244244,
+        "downstream_lab_x_distance_mm": 10.208328233687347,
+        "R_squared": 0.9988406047866197
+      },
+      {
+        "seed_native_column": 46,
+        "seed_s_mm": 10.63838773592829,
+        "seed_profile_centre_y_mm": -0.2503217959141311,
+        "lab_x_mm": 14.905331810023347,
+        "lab_y_mm": 11.423289462147684,
+        "downstream_lab_x_distance_mm": 10.529668189976656,
+        "R_squared": 0.9990579247020122
+      },
+      {
+        "seed_native_column": 45,
+        "seed_s_mm": 10.960763121865511,
+        "seed_profile_centre_y_mm": -0.23895771051399572,
+        "lab_x_mm": 14.583954809358312,
+        "lab_y_mm": 11.395507177527787,
+        "downstream_lab_x_distance_mm": 10.85104519064169,
+        "R_squared": 0.9990016319939135
+      },
+      {
+        "seed_native_column": 44,
+        "seed_s_mm": 11.283138507802732,
+        "seed_profile_centre_y_mm": -0.22784022536970458,
+        "lab_x_mm": 14.262607689559564,
+        "lab_y_mm": 11.367480109697652,
+        "downstream_lab_x_distance_mm": 11.172392310440438,
+        "R_squared": 0.9990643623252045
+      },
+      {
+        "seed_native_column": 43,
+        "seed_s_mm": 11.605513893739952,
+        "seed_profile_centre_y_mm": -0.2181498930950756,
+        "lab_x_mm": 13.941433499687113,
+        "lab_y_mm": 11.338036404809564,
+        "downstream_lab_x_distance_mm": 11.49356650031289,
+        "R_squared": 0.9991355764409392
+      },
+      {
+        "seed_native_column": 42,
+        "seed_s_mm": 11.927889279677174,
+        "seed_profile_centre_y_mm": -0.2078059716412771,
+        "lab_x_mm": 13.620180113583487,
+        "lab_y_mm": 11.309241473203981,
+        "downstream_lab_x_distance_mm": 11.814819886416515,
+        "R_squared": 0.9994968718109167
+      },
+      {
+        "seed_native_column": 41,
+        "seed_s_mm": 12.250264665614393,
+        "seed_profile_centre_y_mm": -0.19363002637234383,
+        "lab_x_mm": 13.298462396285926,
+        "lab_y_mm": 11.284250329586984,
+        "downstream_lab_x_distance_mm": 12.136537603714077,
+        "R_squared": 0.9995593647387729
+      },
+      {
+        "seed_native_column": 40,
+        "seed_s_mm": 12.572640051551616,
+        "seed_profile_centre_y_mm": -0.18057069195205228,
+        "lab_x_mm": 12.97687998014345,
+        "lab_y_mm": 11.2581508027399,
+        "downstream_lab_x_distance_mm": 12.458120019856553,
+        "R_squared": 0.9995719819431479
+      },
+      {
+        "seed_native_column": 39,
+        "seed_s_mm": 12.895015437488835,
+        "seed_profile_centre_y_mm": -0.1719836836280684,
+        "lab_x_mm": 12.655839481435773,
+        "lab_y_mm": 11.227611903616742,
+        "downstream_lab_x_distance_mm": 12.779160518564229,
+        "R_squared": 0.9995233246090355
+      },
+      {
+        "seed_native_column": 38,
+        "seed_s_mm": 13.217390823426058,
+        "seed_profile_centre_y_mm": -0.16406200684918756,
+        "lab_x_mm": 12.334879601796661,
+        "lab_y_mm": 11.196412575367415,
+        "downstream_lab_x_distance_mm": 13.100120398203341,
+        "R_squared": 0.999487232883133
+      },
+      {
+        "seed_native_column": 37,
+        "seed_s_mm": 13.539766209363277,
+        "seed_profile_centre_y_mm": -0.15514759583860904,
+        "lab_x_mm": 12.013799431289515,
+        "lab_y_mm": 11.166198666501828,
+        "downstream_lab_x_distance_mm": 13.421200568710487,
+        "R_squared": 0.999422219214086
+      },
+      {
+        "seed_native_column": 36,
+        "seed_s_mm": 13.862141595300498,
+        "seed_profile_centre_y_mm": -0.1461890154126679,
+        "lab_x_mm": 11.692713908718193,
+        "lab_y_mm": 11.136028601594349,
+        "downstream_lab_x_distance_mm": 13.742286091281809,
+        "R_squared": 0.9994600270006463
+      },
+      {
+        "seed_native_column": 35,
+        "seed_s_mm": 14.184516981237719,
+        "seed_profile_centre_y_mm": -0.13718109611687265,
+        "lab_x_mm": 11.37162240769333,
+        "lab_y_mm": 11.105907512008939,
+        "downstream_lab_x_distance_mm": 14.063377592306672,
+        "R_squared": 0.9994582707145936
+      },
+      {
+        "seed_native_column": 34,
+        "seed_s_mm": 14.506892367174942,
+        "seed_profile_centre_y_mm": -0.12910584473012487,
+        "lab_x_mm": 11.05064391922388,
+        "lab_y_mm": 11.07486062677065,
+        "downstream_lab_x_distance_mm": 14.384356080776122,
+        "R_squared": 0.9994859975246044
+      },
+      {
+        "seed_native_column": 33,
+        "seed_s_mm": 14.82926775311216,
+        "seed_profile_centre_y_mm": -0.12066412339149889,
+        "lab_x_mm": 10.729621025124795,
+        "lab_y_mm": 11.044177511192569,
+        "downstream_lab_x_distance_mm": 14.705378974875208,
+        "R_squared": 0.9995047639935206
+      },
+      {
+        "seed_native_column": 32,
+        "seed_s_mm": 15.151643139049384,
+        "seed_profile_centre_y_mm": -0.1106468874952802,
+        "lab_x_mm": 10.408407223925208,
+        "lab_y_mm": 11.015058301174347,
+        "downstream_lab_x_distance_mm": 15.026592776074795,
+        "R_squared": 0.9995341292313233
+      },
+      {
+        "seed_native_column": 31,
+        "seed_s_mm": 15.474018524986601,
+        "seed_profile_centre_y_mm": -0.09995859334443244,
+        "lab_x_mm": 10.087112109744389,
+        "lab_y_mm": 10.986605204795223,
+        "downstream_lab_x_distance_mm": 15.347887890255613,
+        "R_squared": 0.9995222214373765
+      },
+      {
+        "seed_native_column": 30,
+        "seed_s_mm": 15.796393910923824,
+        "seed_profile_centre_y_mm": -0.09179020833292874,
+        "lab_x_mm": 9.76612233615531,
+        "lab_y_mm": 10.955650766937293,
+        "downstream_lab_x_distance_mm": 15.668877663844693,
+        "R_squared": 0.9994663777097301
+      },
+      {
+        "seed_native_column": 29,
+        "seed_s_mm": 16.118769296861043,
+        "seed_profile_centre_y_mm": -0.08358316065218194,
+        "lab_x_mm": 9.44512787776148,
+        "lab_y_mm": 10.924734706867177,
+        "downstream_lab_x_distance_mm": 15.989872122238522,
+        "R_squared": 0.9993507651863643
+      },
+      {
+        "seed_native_column": 28,
+        "seed_s_mm": 16.441144682798264,
+        "seed_profile_centre_y_mm": -0.07376177361224961,
+        "lab_x_mm": 9.12393780781662,
+        "lab_y_mm": 10.895421091082433,
+        "downstream_lab_x_distance_mm": 16.311062192183382,
+        "R_squared": 0.9992049824821831
+      },
+      {
+        "seed_native_column": 27,
+        "seed_s_mm": 16.76352006873548,
+        "seed_profile_centre_y_mm": -0.062007701901367056,
+        "lab_x_mm": 8.802513552014876,
+        "lab_y_mm": 10.868025919204026,
+        "downstream_lab_x_distance_mm": 16.632486447985126,
+        "R_squared": 0.9990504504339107
+      },
+      {
+        "seed_native_column": 26,
+        "seed_s_mm": 17.085895454672706,
+        "seed_profile_centre_y_mm": -0.04932759700175524,
+        "lab_x_mm": 8.480977087595196,
+        "lab_y_mm": 10.841549957145348,
+        "downstream_lab_x_distance_mm": 16.954022912404806,
+        "R_squared": 0.9989782814363871
+      },
+      {
+        "seed_native_column": 25,
+        "seed_s_mm": 17.408270840609926,
+        "seed_profile_centre_y_mm": -0.03593708839525784,
+        "lab_x_mm": 8.159354542655851,
+        "lab_y_mm": 10.815779164265585,
+        "downstream_lab_x_distance_mm": 17.27564545734415,
+        "R_squared": 0.9989657392785001
+      },
+      {
+        "seed_native_column": 24,
+        "seed_s_mm": 17.730646226547147,
+        "seed_profile_centre_y_mm": -0.02428630156817278,
+        "lab_x_mm": 7.837942802014684,
+        "lab_y_mm": 10.788281468546161,
+        "downstream_lab_x_distance_mm": 17.59705719798532,
+        "R_squared": 0.998983447017767
+      },
+      {
+        "seed_native_column": 23,
+        "seed_s_mm": 18.05302161248437,
+        "seed_profile_centre_y_mm": -0.012575047687016587,
+        "lab_x_mm": 7.51652373450376,
+        "lab_y_mm": 10.760843794336278,
+        "downstream_lab_x_distance_mm": 17.918476265496242,
+        "R_squared": 0.9990944422660066
+      },
+      {
+        "seed_native_column": 22,
+        "seed_s_mm": 18.37539699842159,
+        "seed_profile_centre_y_mm": -0.0018690967787211462,
+        "lab_x_mm": 7.195226480831206,
+        "lab_y_mm": 10.732408224612815,
+        "downstream_lab_x_distance_mm": 18.239773519168796,
+        "R_squared": 0.9991923812473391
+      },
+      {
+        "seed_native_column": 21,
+        "seed_s_mm": 18.69777238435881,
+        "seed_profile_centre_y_mm": 0.00595916990322174,
+        "lab_x_mm": 6.8742779198122115,
+        "lab_y_mm": 10.701116174548101,
+        "downstream_lab_x_distance_mm": 18.56072208018779,
+        "R_squared": 0.9992296958464176
+      },
+      {
+        "seed_native_column": 20,
+        "seed_s_mm": 19.020147770296035,
+        "seed_profile_centre_y_mm": 0.014720056115058892,
+        "lab_x_mm": 6.5532163520999624,
+        "lab_y_mm": 10.670749872113586,
+        "downstream_lab_x_distance_mm": 18.88178364790004,
+        "R_squared": 0.9992410937361051
+      },
+      {
+        "seed_native_column": 19,
+        "seed_s_mm": 19.342523156233252,
+        "seed_profile_centre_y_mm": 0.023832006496144774,
+        "lab_x_mm": 6.232112245496335,
+        "lab_y_mm": 10.640732047072385,
+        "downstream_lab_x_distance_mm": 19.202887754503667,
+        "R_squared": 0.9992914105488534
+      },
+      {
+        "seed_native_column": 18,
+        "seed_s_mm": 19.664898542170473,
+        "seed_profile_centre_y_mm": 0.03325123745626012,
+        "lab_x_mm": 5.910970905314571,
+        "lab_y_mm": 10.611019238448623,
+        "downstream_lab_x_distance_mm": 19.52402909468543,
+        "R_squared": 0.9993115855590747
+      },
+      {
+        "seed_native_column": 17,
+        "seed_s_mm": 19.987273928107697,
+        "seed_profile_centre_y_mm": 0.04190790445415446,
+        "lab_x_mm": 5.5899219659768775,
+        "lab_y_mm": 10.580549484727452,
+        "downstream_lab_x_distance_mm": 19.845078034023125,
+        "R_squared": 0.9993181704901722
+      },
+      {
+        "seed_native_column": 16,
+        "seed_s_mm": 20.30964931404492,
+        "seed_profile_centre_y_mm": 0.0498932649882779,
+        "lab_x_mm": 5.268954369696239,
+        "lab_y_mm": 10.549413370986946,
+        "downstream_lab_x_distance_mm": 20.166045630303763,
+        "R_squared": 0.9993403728907254
+      },
+      {
+        "seed_native_column": 15,
+        "seed_s_mm": 20.632024699982136,
+        "seed_profile_centre_y_mm": 0.05570036402808756,
+        "lab_x_mm": 4.948250716128165,
+        "lab_y_mm": 10.516115046021303,
+        "downstream_lab_x_distance_mm": 20.486749283871838,
+        "R_squared": 0.9993562551564312
+      },
+      {
+        "seed_native_column": 14,
+        "seed_s_mm": 20.95440008591936,
+        "seed_profile_centre_y_mm": 0.063706471316387,
+        "lab_x_mm": 4.6272806059369636,
+        "lab_y_mm": 10.4849995261649,
+        "downstream_lab_x_distance_mm": 20.80771939406304,
+        "R_squared": 0.9994395177023542
+      },
+      {
+        "seed_native_column": 13,
+        "seed_s_mm": 21.276775471856578,
+        "seed_profile_centre_y_mm": 0.071773850485536,
+        "lab_x_mm": 4.306303071354126,
+        "lab_y_mm": 10.453944826714544,
+        "downstream_lab_x_distance_mm": 21.128696928645876,
+        "R_squared": 0.9994843343855734
+      },
+      {
+        "seed_native_column": 12,
+        "seed_s_mm": 21.5991508577938,
+        "seed_profile_centre_y_mm": 0.07977731033005626,
+        "lab_x_mm": 3.985333281957054,
+        "lab_y_mm": 10.422826678921748,
+        "downstream_lab_x_distance_mm": 21.44966671804295,
+        "R_squared": 0.9995314815299227
+      },
+      {
+        "seed_native_column": 11,
+        "seed_s_mm": 21.92152624373102,
+        "seed_profile_centre_y_mm": 0.08540037377668186,
+        "lab_x_mm": 3.664651928215605,
+        "lab_y_mm": 10.389345674408014,
+        "downstream_lab_x_distance_mm": 21.770348071784397,
+        "R_squared": 0.9995594903352747
+      },
+      {
+        "seed_native_column": 10,
+        "seed_s_mm": 22.24390162966824,
+        "seed_profile_centre_y_mm": 0.0901870220518556,
+        "lab_x_mm": 3.3440719239630745,
+        "lab_y_mm": 10.355034417751778,
+        "downstream_lab_x_distance_mm": 22.090928076036928,
+        "R_squared": 0.9995810004184704
+      },
+      {
+        "seed_native_column": 9,
+        "seed_s_mm": 22.56627701560546,
+        "seed_profile_centre_y_mm": 0.09605896631929171,
+        "lab_x_mm": 3.0233604130163876,
+        "lab_y_mm": 10.321800460209165,
+        "downstream_lab_x_distance_mm": 22.411639586983615,
+        "R_squared": 0.9995859044818366
+      },
+      {
+        "seed_native_column": 8,
+        "seed_s_mm": 22.888652401542686,
+        "seed_profile_centre_y_mm": 0.10144494002831414,
+        "lab_x_mm": 2.702707787739641,
+        "lab_y_mm": 10.288084112926278,
+        "downstream_lab_x_distance_mm": 22.73229221226036,
+        "R_squared": 0.9995511236510728
+      },
+      {
+        "seed_native_column": 7,
+        "seed_s_mm": 23.211027787479903,
+        "seed_profile_centre_y_mm": 0.10568836378400734,
+        "lab_x_mm": 2.3821936066922653,
+        "lab_y_mm": 10.253233634437928,
+        "downstream_lab_x_distance_mm": 23.052806393307737,
+        "R_squared": 0.9995163849992467
+      },
+      {
+        "seed_native_column": 6,
+        "seed_s_mm": 23.533403173417124,
+        "seed_profile_centre_y_mm": 0.11225518987495084,
+        "lab_x_mm": 2.061397896032233,
+        "lab_y_mm": 10.220689438562061,
+        "downstream_lab_x_distance_mm": 23.37360210396777,
+        "R_squared": 0.9994568592168803
+      },
+      {
+        "seed_native_column": 5,
+        "seed_s_mm": 23.85577855935435,
+        "seed_profile_centre_y_mm": 0.11835545184785688,
+        "lab_x_mm": 1.7406587195391126,
+        "lab_y_mm": 10.187682116392176,
+        "downstream_lab_x_distance_mm": 23.69434128046089,
+        "R_squared": 0.9994117292041699
+      },
+      {
+        "seed_native_column": 4,
+        "seed_s_mm": 24.178153945291566,
+        "seed_profile_centre_y_mm": 0.12360239087298755,
+        "lab_x_mm": 1.4200229412716538,
+        "lab_y_mm": 10.15382775888647,
+        "downstream_lab_x_distance_mm": 24.01497705872835,
+        "R_squared": 0.9993584528901274
+      },
+      {
+        "seed_native_column": 3,
+        "seed_s_mm": 24.500529331228787,
+        "seed_profile_centre_y_mm": 0.13238620296831985,
+        "lab_x_mm": 1.0989585956009797,
+        "lab_y_mm": 10.123484213408716,
+        "downstream_lab_x_distance_mm": 24.336041404399023,
+        "R_squared": 0.9992844067563253
+      },
+      {
+        "seed_native_column": 2,
+        "seed_s_mm": 24.822904717166004,
+        "seed_profile_centre_y_mm": 0.14351184945675458,
+        "lab_x_mm": 0.7776104868817946,
+        "lab_y_mm": 10.095465246786802,
+        "downstream_lab_x_distance_mm": 24.657389513118208,
+        "R_squared": 0.9991960275950288
+      }
+    ],
+    "seed_peak_fit": {
+      "requested_interval_mm": [
+        5,
+        22
+      ],
+      "actual_interval_mm": [
+        5.120000000000001,
+        21.76
+      ],
+      "centres": 53,
+      "slope": -0.12207073457615343,
+      "intercept_mm": 12.960833747836029,
+      "downward_angle_from_left_horizontal_deg": 6.95970473256355,
+      "residual_RMS_mm": 0.12308517058474926,
+      "residual_max_abs_mm": 0.29863221487190295
+    }
+  },
+  "sensitivity": [
+    {
+      "requested_interval_mm": [
+        2,
+        15
+      ],
+      "actual_interval_mm": [
+        6.032449326070228,
+        14.705378974875208
+      ],
+      "centres": 28,
+      "slope": -0.09023710427776266,
+      "intercept_mm": 12.375549424046236,
+      "downward_angle_from_left_horizontal_deg": 5.156240191857126,
+      "residual_RMS_mm": 0.003299934383543108,
+      "residual_max_abs_mm": 0.006786054030342825,
+      "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares"
+    },
+    {
+      "requested_interval_mm": [
+        5,
+        18
+      ],
+      "actual_interval_mm": [
+        6.032449326070228,
+        17.918476265496242
+      ],
+      "centres": 38,
+      "slope": -0.09056901669076606,
+      "intercept_mm": 12.378484466459597,
+      "downward_angle_from_left_horizontal_deg": 5.175103210081896,
+      "residual_RMS_mm": 0.003564410770931992,
+      "residual_max_abs_mm": 0.007986016294259102,
+      "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares"
+    },
+    {
+      "requested_interval_mm": [
+        5,
+        22
+      ],
+      "actual_interval_mm": [
+        6.032449326070228,
+        21.770348071784397
+      ],
+      "centres": 50,
+      "slope": -0.09091801272147305,
+      "intercept_mm": 12.382410825484433,
+      "downward_angle_from_left_horizontal_deg": 5.194935899504067,
+      "residual_RMS_mm": 0.004673611186894464,
+      "residual_max_abs_mm": 0.013748368135027889,
+      "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares"
+    },
+    {
+      "requested_interval_mm": [
+        8,
+        24
+      ],
+      "actual_interval_mm": [
+        8.280856237627262,
+        23.69434128046089
+      ],
+      "centres": 49,
+      "slope": -0.09218068617522027,
+      "intercept_mm": 12.398947573161362,
+      "downward_angle_from_left_horizontal_deg": 5.266680438776847,
+      "residual_RMS_mm": 0.00958803907459583,
+      "residual_max_abs_mm": 0.027104819066453345,
+      "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares"
+    },
+    {
+      "requested_interval_mm": [
+        10,
+        25
+      ],
+      "actual_interval_mm": [
+        10.208328233687347,
+        24.657389513118208
+      ],
+      "centres": 46,
+      "slope": -0.0935181272261615,
+      "intercept_mm": 12.421423046523023,
+      "downward_angle_from_left_horizontal_deg": 5.342655176257356,
+      "residual_RMS_mm": 0.010824077708448933,
+      "residual_max_abs_mm": 0.022077816876585388,
+      "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares"
+    },
+    {
+      "requested_interval_mm": [
+        5,
+        24
+      ],
+      "actual_interval_mm": [
+        6.032449326070228,
+        23.69434128046089
+      ],
+      "centres": 56,
+      "slope": -0.09189103711198808,
+      "intercept_mm": 12.393664097811032,
+      "downward_angle_from_left_horizontal_deg": 5.2502241645386505,
+      "residual_RMS_mm": 0.009276613553623003,
+      "residual_max_abs_mm": 0.028684387471912487,
+      "estimator": "Reliable Gaussian profile centres; equal-weight straight-line least squares"
+    }
+  ],
+  "secondary_fit": {
+    "requested_interval_mm": [
+      5,
+      22
+    ],
+    "actual_interval_mm": [
+      5.120000000000001,
+      21.76
+    ],
+    "centres": 53,
+    "slope": -0.12207073457615343,
+    "intercept_mm": 12.960833747836029,
+    "downward_angle_from_left_horizontal_deg": 6.95970473256355,
+    "residual_RMS_mm": 0.12308517058474926,
+    "residual_max_abs_mm": 0.29863221487190295
+  },
+  "rotation_lab_to_levelled": [
+    [
+      0.9958924053072633,
+      0.09054455837494416
+    ],
+    [
+      -0.09054455837494416,
+      0.9958924053072633
+    ]
+  ],
+  "inverse_rotation": [
+    [
+      0.9958924053072633,
+      -0.09054455837494416
+    ],
+    [
+      0.09054455837494416,
+      0.9958924053072633
+    ]
+  ],
+  "rotation_angle_deg": -5.194935899504067,
+  "reference_point_lab_mm": [
+    25.435000000000002,
+    12.382410825484433
+  ],
+  "reference_definition": "Fitted axis at rightmost supported measurement plane, not atomiser surface",
+  "coordinate_convention": "Levelled Cartesian x positive right, y positive up; x<0 is downstream left of reference. Axial velocity U=-horizontal u, positive leftward; transverse V=vertical v, positive upward.",
+  "covariance_definition": "cov(U,V)=-C_levelled[0,1]; C_levelled=Q C_lab Q.T",
+  "crop_bounds_x_y_mm": [
+    -24.92967822208194,
+    -0.4545900636073652,
+    -5.0,
+    5.0
+  ],
+  "crop_corners_original_lab_mm": [
+    [
+      1.0604455837494413,
+      5.145702093900244
+    ],
+    [
+      0.15500000000000114,
+      15.104626146972876
+    ],
+    [
+      25.435000000000002,
+      7.36178814239715
+    ],
+    [
+      24.529554416250562,
+      17.32071219546978
+    ]
+  ],
+  "axial_coverage_fraction": 0.9641833234276328,
+  "all_native_nodes_preserved": 25520,
+  "no_ZNMF": true,
+  "figure_count": 28,
+  "gravity_levelled_m_s2": [
+    -0.887938793387646,
+    -9.766368256506473
+  ],
+  "field_y_zero_definition": "Single straight axis fitted to reliable Gaussian profile centres; no row-wise shifts",
+  "profile_y_zero_definition": "Each transverse comparison uses y_profile=y_field-mu(s); original field coordinates exported",
+  "mean_axial_range_m_s": [
+    -0.39589518220144604,
+    2.2381187137679714
+  ]
+}
